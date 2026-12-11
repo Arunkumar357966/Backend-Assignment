@@ -18,7 +18,7 @@ function Temperature() {
         <div>
             <p>{msg}</p>
             <input type="number"  onChange={(e) =>setMsg(e.target.value)} />
-            <button onClick={()=>feverCheck()}>Send</button>
+            <button onClick={feverCheck}>Send</button>
         </div>
     )
 } 

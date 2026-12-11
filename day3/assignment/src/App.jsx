@@ -7,10 +7,10 @@ import Vehicle from './components/Vehicle'
 function App(){
     return (
         <div>
-            {/* <Counter/> */}
+            <Counter/>
            {/* <Temperature/>  */}
            {/* <Age/> */}
-           <Vehicle/>
+           {/* <Vehicle/> */}
         </div>
     )
 }

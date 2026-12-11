@@ -7,7 +7,7 @@ function Vehicle(){
         if(Vehicle >80){ 
             setVehicle("Over Speeding")
         }
-        else if(Vehicle >=40 && 80){ 
+        else if(Vehicle >=40 && Vehicle <80){ 
             setVehicle("Normal Speed")
         }
         else{ 
@@ -18,7 +18,7 @@ function Vehicle(){
         <div>
             <p>{Vehicle}</p>
             <input type="number" onChange={(e)=>setVehicle(e.target.value)} />
-            <button onClick={()=>Speed()}>Speed</button>
+            <button onClick={Speed}>Speed</button>
         </div>
     )
 }
